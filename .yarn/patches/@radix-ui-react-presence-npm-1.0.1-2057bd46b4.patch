@@ -1,0 +1,46 @@
+diff --git a/dist/index.js b/dist/index.js
+index 8d89ba7feaaa4cfec92a78feebcf5a8526ae8552..ad44280a7c83118136034a89bf44bb41bcb08400 100644
+--- a/dist/index.js
++++ b/dist/index.js
+@@ -27,7 +27,7 @@ const $a2fa0214bb2735a1$export$99c2b779aa4e8b8b = (props)=>{
+     const child = typeof children === 'function' ? children({
+         present: presence.isPresent
+     }) : $fnLeV$react.Children.only(children);
+-    const ref = $fnLeV$radixuireactcomposerefs.useComposedRefs(presence.ref, child.ref);
++    const ref = $fnLeV$radixuireactcomposerefs.useComposedRefs(presence.ref, getElementRef(child));
+     const forceMount = typeof children === 'function';
+     return forceMount || presence.isPresent ? /*#__PURE__*/ $fnLeV$react.cloneElement(child, {
+         ref: ref
+@@ -141,3 +141,9 @@ $a2fa0214bb2735a1$export$99c2b779aa4e8b8b.displayName = 'Presence';
+ 
+ 
+ //# sourceMappingURL=index.js.map
++
++function getElementRef(element) {
++    var desc = Object.getOwnPropertyDescriptor(element, "ref");
++    if (desc && typeof desc.get === "function") return element.props.ref;
++    return element.ref;
++}
+diff --git a/dist/index.mjs b/dist/index.mjs
+index 1a5bc83da85688082abb70f49ebee4180e550556..293baa5cca9371ae3444413e45e0362c2d2333f5 100644
+--- a/dist/index.mjs
++++ b/dist/index.mjs
+@@ -22,7 +22,7 @@ const $921a889cee6df7e8$export$99c2b779aa4e8b8b = (props)=>{
+     const child = typeof children === 'function' ? children({
+         present: presence.isPresent
+     }) : $iqq3r$Children.only(children);
+-    const ref = $iqq3r$useComposedRefs(presence.ref, child.ref);
++    const ref = $iqq3r$useComposedRefs(presence.ref, getElementRef(child));
+     const forceMount = typeof children === 'function';
+     return forceMount || presence.isPresent ? /*#__PURE__*/ $iqq3r$cloneElement(child, {
+         ref: ref
+@@ -137,3 +137,9 @@ $921a889cee6df7e8$export$99c2b779aa4e8b8b.displayName = 'Presence';
+ 
+ export {$921a889cee6df7e8$export$99c2b779aa4e8b8b as Presence};
+ //# sourceMappingURL=index.mjs.map
++
++function getElementRef(element) {
++    var desc = Object.getOwnPropertyDescriptor(element, "ref");
++    if (desc && typeof desc.get === "function") return element.props.ref;
++    return element.ref;
++}

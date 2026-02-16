@@ -1,0 +1,7 @@
+undecided:
+  - "@meetora/app-store-cli"
+  - "@meetora/platform-constants"
+  - "@meetora/platform-enums"
+  - "@meetora/platform-types"
+  - "@meetora/platform-utils"
+  - "@meetora/prisma"

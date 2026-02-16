@@ -1,0 +1,46 @@
+diff --git a/dist/index.js b/dist/index.js
+index 3c7b76d6e49df3c8774398e4d6f24ada314da005..b335630e5b47b734c98013f5b89a83af6e333d11 100644
+--- a/dist/index.js
++++ b/dist/index.js
+@@ -47,7 +47,7 @@ $82dc8d030dec7549$export$8c6ed5c666ac1360.displayName = 'Slot';
+     const { children: children , ...slotProps } = props;
+     if (/*#__PURE__*/ $dAvBt$react.isValidElement(children)) return /*#__PURE__*/ $dAvBt$react.cloneElement(children, {
+         ...$82dc8d030dec7549$var$mergeProps(slotProps, children.props),
+-        ref: forwardedRef ? $dAvBt$radixuireactcomposerefs.composeRefs(forwardedRef, children.ref) : children.ref
++        ref: forwardedRef ? $dAvBt$radixuireactcomposerefs.composeRefs(forwardedRef, $82dc8d030dec7549$var$getElementRef(children)) : $82dc8d030dec7549$var$getElementRef(children)
+     });
+     return $dAvBt$react.Children.count(children) > 1 ? $dAvBt$react.Children.only(null) : null;
+ });
+@@ -96,3 +96,9 @@ const $82dc8d030dec7549$export$be92b6f5f03c0fe9 = $82dc8d030dec7549$export$8c6ed
+ 
+ 
+ //# sourceMappingURL=index.js.map
++
++function $82dc8d030dec7549$var$getElementRef(element) {
++    var desc = Object.getOwnPropertyDescriptor(element, "ref");
++    if (desc && typeof desc.get === "function") return element.props.ref;
++    return element.ref;
++}
+diff --git a/dist/index.mjs b/dist/index.mjs
+index b11398c2c45bdf5b48a5cb7caac55bac228002a1..2daa520159099039113dd90868d49425128626e5 100644
+--- a/dist/index.mjs
++++ b/dist/index.mjs
+@@ -37,7 +37,7 @@ $5e63c961fc1ce211$export$8c6ed5c666ac1360.displayName = 'Slot';
+     const { children: children , ...slotProps } = props;
+     if (/*#__PURE__*/ $9IrjX$isValidElement(children)) return /*#__PURE__*/ $9IrjX$cloneElement(children, {
+         ...$5e63c961fc1ce211$var$mergeProps(slotProps, children.props),
+-        ref: forwardedRef ? $9IrjX$composeRefs(forwardedRef, children.ref) : children.ref
++        ref: forwardedRef ? $9IrjX$composeRefs(forwardedRef, $5e63c961fc1ce211$var$getElementRef(children)) : $5e63c961fc1ce211$var$getElementRef(children)
+     });
+     return $9IrjX$Children.count(children) > 1 ? $9IrjX$Children.only(null) : null;
+ });
+@@ -87,3 +87,9 @@ const $5e63c961fc1ce211$export$be92b6f5f03c0fe9 = $5e63c961fc1ce211$export$8c6ed
+ 
+ export {$5e63c961fc1ce211$export$8c6ed5c666ac1360 as Slot, $5e63c961fc1ce211$export$d9f1ccf0bdb05d45 as Slottable, $5e63c961fc1ce211$export$be92b6f5f03c0fe9 as Root};
+ //# sourceMappingURL=index.mjs.map
++
++function $5e63c961fc1ce211$var$getElementRef(element) {
++    var desc = Object.getOwnPropertyDescriptor(element, "ref");
++    if (desc && typeof desc.get === "function") return element.props.ref;
++    return element.ref;
++}

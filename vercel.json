@@ -1,0 +1,5 @@
+{
+  "framework": "nextjs",
+  "installCommand": "SKIP_POSTINSTALL=1 yarn install",
+  "buildCommand": "yarn build"
+}
