@@ -1,0 +1,25 @@
+{
+  "name": "@meetora/feature-auth",
+  "sideEffects": false,
+  "private": true,
+  "description": "Meetora's main auth code",
+  "authors": "Webxela",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@meetora/dayjs": "workspace:*",
+    "@meetora/i18n": "workspace:*",
+    "@meetora/lib": "workspace:*",
+    "@meetora/prisma": "workspace:*",
+    "@meetora/trpc": "workspace:*",
+    "@meetora/ui": "workspace:*",
+    "bcryptjs": "2.4.3",
+    "dub": "0.59.1",
+    "handlebars": "4.7.10",
+    "jose": "4.15.9",
+    "lru-cache": "9.0.3",
+    "next-auth": "4.24.15",
+    "nodemailer": "7.0.12",
+    "otplib": "12.0.1"
+  }
+}

@@ -1,0 +1,15 @@
+export { PrismaOOORepository } from "@meetora/features/ooo/repositories/PrismaOOORepository";
+export { PrismaHolidayRepository } from "@meetora/features/holidays/repositories/PrismaHolidayRepository";
+export { ScheduleRepository as PrismaScheduleRepository } from "@meetora/features/schedules/repositories/ScheduleRepository";
+export { BookingRepository as PrismaBookingRepository } from "@meetora/features/bookings/repositories/BookingRepository";
+export { EventTypeRepository as PrismaEventTypeRepository } from "@meetora/features/eventtypes/repositories/eventTypeRepository";
+export { PrismaSelectedSlotRepository } from "@meetora/features/selectedSlots/repositories/PrismaSelectedSlotRepository";
+export { UserRepository as PrismaUserRepository } from "@meetora/features/users/repositories/UserRepository";
+export { FeaturesRepository as PrismaFeaturesRepository } from "@meetora/features/flags/features.repository";
+export { MembershipRepository as PrismaMembershipRepository } from "@meetora/features/membership/repositories/MembershipRepository";
+export { HostRepository as PrismaHostRepository } from "@meetora/features/host/repositories/HostRepository";
+export { BookingReferenceRepository as PrismaBookingReferenceRepository } from "@meetora/features/bookingReference/repositories/BookingReferenceRepository";
+export { PrismaBookingAttendeeRepository } from "@meetora/features/bookings/repositories/PrismaBookingAttendeeRepository";
+export { ProfileRepository as PrismaProfileRepository } from "@meetora/features/profile/repositories/ProfileRepository";
+export { AccessCodeRepository as PrismaAccessCodeRepository } from "@meetora/features/oauth/repositories/AccessCodeRepository";
+export { OAuthClientRepository as PrismaOAuthClientRepository } from "@meetora/features/oauth/repositories/OAuthClientRepository";

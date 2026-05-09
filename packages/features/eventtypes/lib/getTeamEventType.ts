@@ -1,0 +1,20 @@
+import { prisma } from "@meetora/prisma";
+import { getPublicEventSelect } from "./getPublicEvent";
+
+export async function getTeamEventType(teamSlug: string, meetingSlug: string, orgSlug: string | null) {
+  return await prisma.eventType.findFirst({
+    where: {
+      team: {
+        slug: teamSlug,
+        parent: orgSlug ? { slug: orgSlug } : null,
+      },
+      OR: [{ slug: meetingSlug }, { slug: { startsWith: `${meetingSlug}-team-id-` } }],
+    },
+    // IMPORTANT:
+    // This ensures that the queried event type has everything expected in Booker
+    select: getPublicEventSelect(false),
+    orderBy: {
+      slug: "asc",
+    },
+  });
+}

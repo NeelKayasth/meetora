@@ -1,0 +1,23 @@
+{
+  "name": "@meetora/emails",
+  "sideEffects": false,
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dx": "docker compose up -d || docker-compose up -d"
+  },
+  "dependencies": {
+    "@meetora/dayjs": "workspace:*",
+    "@meetora/lib": "workspace:*",
+    "rrule": "2.7.1"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@meetora/testing": "workspace:*",
+    "@meetora/tsconfig": "workspace:*",
+    "@meetora/types": "workspace:*"
+  }
+}
