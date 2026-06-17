@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "private": true,
+  "name": "@meetora/gtm",
+  "version": "0.0.0",
+  "main": "./index.ts",
+  "dependencies": {
+    "@meetora/lib": "workspace:*"
+  },
+  "devDependencies": {
+    "@meetora/types": "workspace:*"
+  },
+  "description": "App to install Google Tag Manager"
+}

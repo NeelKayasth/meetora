@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "private": true,
+  "name": "@meetora/exchangecalendar",
+  "version": "0.0.0",
+  "main": "./index.ts",
+  "description": "Fetch Microsoft Exchange calendars and availabilities using Exchange Web Services (EWS).",
+  "dependencies": {
+    "@meetora/lib": "workspace:*",
+    "@meetora/prisma": "workspace:*",
+    "@ewsjs/xhr": "3.1.3",
+    "ews-javascript-api": "0.11.0"
+  },
+  "devDependencies": {
+    "@meetora/types": "workspace:*"
+  }
+}

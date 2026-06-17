@@ -1,0 +1,21 @@
+{
+  "private": true,
+  "name": "@meetora/exchange2013calendar",
+  "version": "0.0.0",
+  "main": "./index.ts",
+  "description": "For calendars hosted on on-premises Microsoft Exchange 2013 servers",
+  "dependencies": {
+    "@meetora/lib": "workspace:*",
+    "@meetora/prisma": "workspace:*",
+    "@meetora/ui": "workspace:*",
+    "ews-javascript-api": "0.11.0"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0",
+    "react-hook-form": "^7.0.0"
+  },
+  "devDependencies": {
+    "@meetora/types": "workspace:*"
+  }
+}

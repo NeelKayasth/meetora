@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "private": true,
+  "name": "@meetora/demodesk",
+  "version": "0.0.1",
+  "main": "./index.ts",
+  "dependencies": {
+    "@meetora/lib": "workspace:*"
+  },
+  "devDependencies": {
+    "@meetora/types": "workspace:*"
+  },
+  "description": "Run Professional Video Meetings, Coach Sales Teams in Real-Time with AI, And Schedule Meetings on Auto-Pilot. 100% GDPR Compliant, Enterprise Ready."
+}

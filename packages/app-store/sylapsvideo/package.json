@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "private": true,
+  "name": "@meetora/sylapsvideo",
+  "version": "0.0.0",
+  "main": "./index.ts",
+  "description": "Free Audio and Video Conferencing, Online Collaboration, Screen Sharing on web browser, mobile and desktop.",
+  "dependencies": {
+    "@meetora/lib": "workspace:*"
+  },
+  "devDependencies": {
+    "@meetora/types": "workspace:*"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "name": "@meetora/hubspot",
+  "version": "0.0.0",
+  "main": "./index.ts",
+  "description": "HubSpot is a cloud-based CRM designed to help align sales and marketing teams, foster sales enablement, boost ROI and optimize your inbound marketing strategy to generate more, qualified leads.",
+  "dependencies": {
+    "@meetora/lib": "workspace:*",
+    "@meetora/prisma": "workspace:*",
+    "@hubspot/api-client": "6.0.1"
+  },
+  "devDependencies": {
+    "@meetora/types": "workspace:*"
+  }
+}

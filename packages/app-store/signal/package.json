@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "private": true,
+  "name": "@meetora/signal",
+  "version": "0.0.0",
+  "main": "./index.ts",
+  "description": "Schedule a chat with your guests or have a Signal Video call.",
+  "dependencies": {
+    "@meetora/lib": "workspace:*"
+  },
+  "devDependencies": {
+    "@meetora/types": "workspace:*"
+  }
+}

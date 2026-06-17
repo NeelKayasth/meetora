@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "private": true,
+  "name": "@meetora/basic",
+  "version": "0.0.0",
+  "main": "./index.ts",
+  "dependencies": {
+    "@meetora/lib": "workspace:*"
+  },
+  "devDependencies": {
+    "@meetora/types": "workspace:*"
+  },
+  "description": "It is a template for an app that can be installed and provides no other feature."
+}

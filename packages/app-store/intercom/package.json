@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "private": true,
+  "name": "@meetora/intercom",
+  "version": "0.0.0",
+  "main": "./index.ts",
+  "dependencies": {
+    "@meetora/lib": "workspace:*"
+  },
+  "devDependencies": {
+    "@meetora/types": "workspace:*"
+  },
+  "description": "Enhance your scheduling and appointment management experience with the Intercom Integration for Meetora."
+}

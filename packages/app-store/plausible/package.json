@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "private": true,
+  "name": "@meetora/plausible",
+  "version": "0.0.0",
+  "main": "./index.ts",
+  "description": "Simple, privacy-friendly Google Analytics alternative.",
+  "dependencies": {
+    "@meetora/lib": "workspace:*"
+  },
+  "devDependencies": {
+    "@meetora/types": "workspace:*"
+  }
+}

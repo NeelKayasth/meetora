@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "private": true,
+  "name": "@meetora/vital",
+  "version": "0.1.0",
+  "main": "./index.ts",
+  "description": "Connect your health data or wearables to trigger actions on your calendar.",
+  "dependencies": {
+    "@meetora/i18n": "workspace:*",
+    "@meetora/prisma": "workspace:*",
+    "@tryvital/vital-node": "1.4.6",
+    "queue": "6.0.2"
+  },
+  "devDependencies": {
+    "@meetora/types": "workspace:*"
+  }
+}
