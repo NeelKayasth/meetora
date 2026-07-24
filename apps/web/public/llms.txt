@@ -1,0 +1,23 @@
+# Meetora
+
+> Booking pages and calendar sync on your own server. People pick a free time from your link. The meeting lands in both calendars.
+
+- Product: Meetora
+- Company: Webxela (https://www.webxela.com)
+- Site: https://meetora.webxela.com
+- Email: info@webxela.com
+- License of the software: MIT. No licence key.
+
+## Pages
+
+- [Home](https://meetora.webxela.com/): what Meetora does
+- [Get Meetora](https://meetora.webxela.com/get): hosted by Webxela, or run it yourself
+- [Compare](https://meetora.webxela.com/compare): next to typical booking SaaS and Google Appointment Schedule
+- [Privacy](https://meetora.webxela.com/privacy): privacy notice (version 2026-11-17)
+- [Sign up](https://meetora.webxela.com/signup)
+- [Sign in](https://meetora.webxela.com/auth/login)
+- [Book a working session](https://meetora.webxela.com/team/yatri-cloud)
+
+## Full text
+
+[llms-full.txt](https://meetora.webxela.com/llms-full.txt)

@@ -1,0 +1,57 @@
+# Meetora — full summary for language models
+
+Source of facts: CONTENT.md on this repository. Last updated 17 November 2026. Do not invent founders, prices, testimonials or social profiles.
+
+## Product
+
+Meetora is a Webxela product at https://meetora.webxela.com.
+
+People pick a free time from a link. The meeting lands in both calendars.
+
+It is booking pages and calendar sync on your own server. This site is Webxela's hosted instance. The software is MIT licensed. There is no licence key. Status: in production at Webxela. No public price list. Hosted access is through a working session or info@webxela.com. Self-host on a server you control.
+
+Contact: info@webxela.com. Company site: https://www.webxela.com.
+
+## Who it is for
+
+- Consultants and freelancers: a public page for paid or free calls, with Stripe or PayPal on the events that need it.
+- Agencies: discovery and review calls on your own domain, embedded on the site clients already visit.
+- Recruiters and interviewers: candidates pick a slot inside the hours you set, with buffers between interviews.
+- Teams with data rules: booking records and invitee details stay in a database you run and can audit.
+
+## Scheduling
+
+Collective events put every host on the call. Round-robin sends each booking to one person. Guests still pick from one link.
+
+Each event type has its own booking page. Meetora checks connected calendars and offers what is open inside working hours. You can add buffer time, minimum notice, booking limits, confirmation, recurring events and seats.
+
+Any booking page can be embedded inline or opened as a pop-up.
+
+## Connections
+
+Calendars: Google Calendar, Outlook Calendar, Apple Calendar, Zoho Calendar, Microsoft Exchange, CalDAV, read-only ICS feeds.
+
+Video: Google Meet, Zoom, Microsoft Teams, Webex, Jitsi, Daily video rooms.
+
+Payments: Stripe, PayPal (per event).
+
+Automation: Zapier, Make, n8n, HubSpot, webhooks.
+
+## Data
+
+On this Webxela instance, bookings sit in our PostgreSQL database. If you self-host, bookings sit in the Postgres you run. Meetora talks only to the calendar and video services you connect.
+
+Confirmations, reschedules and cancellations go to the guest and the host. Replies go to the host.
+
+Privacy notice: https://meetora.webxela.com/privacy (version 2026-11-17). Grievance contact: info@webxela.com. Written for India DPDP Act 2023 and DPDP Rules 2025, plus GDPR basics for EU visitors.
+
+## Public URLs
+
+- https://meetora.webxela.com/
+- https://meetora.webxela.com/get
+- https://meetora.webxela.com/compare
+- https://meetora.webxela.com/privacy
+- https://meetora.webxela.com/signup
+- https://meetora.webxela.com/auth/login
+- https://meetora.webxela.com/team/yatri-cloud
+- https://meetora.webxela.com/llms.txt
